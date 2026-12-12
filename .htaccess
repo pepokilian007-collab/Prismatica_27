@@ -1,0 +1,21 @@
+# Bisherige Adressen /band und /media weiter bedienen
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(band|media)/?$ $1.html [L]
+</IfModule>
+
+# Texte komprimiert ausliefern
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript
+</IfModule>
+
+# Bilder, Schriften und Medien im Browser zwischenspeichern
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType audio/mpeg "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType text/css "access plus 1 day"
+</IfModule>

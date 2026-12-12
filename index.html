@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prismatica – Metal with Soul</title>
+<meta name="description" content="Metal Band aus der Schweiz">
+<meta property="og:title" content="Prismatica – Metal with Soul">
+<meta property="og:description" content="Metal Band aus der Schweiz">
+<meta property="og:image" content="https://www.prismatica.ch/bilder/gruppe.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="bilder/favicon.png" type="image/png">
+<link rel="preload" href="schriften/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+<script src="js/start.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="kopf">
+  <div class="rahmen">
+    <a class="logo" href="index.html"><img src="bilder/logo.jpg" width="640" height="211" alt="Prismatica"></a>
+    <nav aria-label="Hauptmenü">
+      <ul>
+        <li><a href="index.html" aria-current="page">Main</a></li>
+        <li><a href="band.html">Band</a></li>
+        <li><a href="media.html">Media</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <!-- Bildwechsel: data-takt = Haltezeit des Fotos in Millisekunden. Das Video läuft immer ganz ab. -->
+  <section class="buehne" data-takt="2000" aria-label="Bandfotos">
+    <div class="bild aktiv">
+      <picture>
+        <source media="(max-width: 760px)" srcset="bilder/start-band-klein.jpg">
+        <img src="bilder/start-band.jpg" width="1920" height="860" alt="Prismatica im Bandraum" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="bild">
+      <video src="videos/start-intro.mp4" muted playsinline preload="auto" aria-label="Prismatica Intro: Wald mit farbigen Lichtstreifen"></video>
+    </div>
+    <div class="buehne-text rahmen">
+      <h1>Metal with Soul</h1>
+      <button class="pause" type="button" aria-pressed="false" aria-label="Animation anhalten" hidden>
+        <svg class="halt" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg>
+        <svg class="weiter" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <section class="abschnitt">
+    <div class="rahmen zwei">
+      <div>
+        <h2>Über uns</h2>
+        <p>Wir sind Prismatica aus Sursee. Bei uns gibt es Metal with Soul, harte Riffs und gefühlvolle Balladen zu hören. Ob im Bandraum oder auf der Bühne, wir sind mit Power und Leidenschaft dabei.</p>
+      </div>
+      <img src="bilder/gruppe.jpg" srcset="bilder/gruppe-klein.jpg 700w, bilder/gruppe.jpg 1200w" sizes="(max-width: 760px) 92vw, 590px" width="1200" height="800" alt="Die fünf Mitglieder von Prismatica vor dem Schriftzug der Band" loading="lazy">
+    </div>
+  </section>
+
+  <section class="konzerte abschnitt" id="konzerte">
+    <div class="rahmen">
+      <h2>Upcoming Concerts</h2>
+      <!-- TERMINE: nur hier pflegen. Pro Konzert ein <li>-Block, vergangene Blöcke löschen. -->
+      <ul class="termine">
+        <li>
+          <time datetime="2027-01-09">Sa, 09.01.2027</time>
+          <span><strong>Met-Bar</strong>, Lenzburg</span>
+          <a href="https://www.metbar.ch/">Met-Bar Lenzburg</a>
+        </li>
+        <li>
+          <time datetime="2027-09-25">Sa, 25.09.2027</time>
+          <span><strong>Rusmu Sound Festival</strong>, Ruswil LU</span>
+          <a href="http://www.rusmu-sound.ch">rusmu-sound.ch</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="abschnitt" id="buche-uns">
+    <div class="rahmen buchen">
+      <h2>Buche uns</h2>
+      <p>Wir spielen an deinem Anlass, kontaktiere uns.</p>
+      <p class="adresse"><a href="mailto:hello@prismatica.ch">hello@prismatica.ch</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="rahmen">
+    <p>© Alle Rechte vorbehalten</p>
+    <ul>
+      <li><a href="https://www.facebook.com/share/1XHnRvMavf/">Facebook</a></li>
+      <li><a href="https://instagram.com/prismatica6210">Instagram</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

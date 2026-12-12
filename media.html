@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media – Prismatica</title>
+<meta name="description" content="Metal Band aus der Schweiz">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="bilder/favicon.png" type="image/png">
+<link rel="preload" href="schriften/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+<script src="inhalt/medien.js" defer></script>
+<script src="js/media.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="kopf">
+  <div class="rahmen">
+    <a class="logo" href="index.html"><img src="bilder/logo.jpg" width="640" height="211" alt="Prismatica"></a>
+    <nav aria-label="Hauptmenü">
+      <ul>
+        <li><a href="index.html">Main</a></li>
+        <li><a href="band.html">Band</a></li>
+        <li><a href="media.html" aria-current="page">Media</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <h1 class="versteckt">Media</h1>
+
+  <!-- Songs und Videos stehen in der Datei inhalt/medien.js -->
+  <section class="rahmen abschnitt" id="songs">
+    <h2>Songs</h2>
+    <p class="leer">Noch keine MP3-Dateien hinterlegt.</p>
+    <ol class="lieder"></ol>
+    <audio controls preload="none" hidden></audio>
+  </section>
+
+  <section class="rahmen abschnitt" id="videos">
+    <h2>Videos</h2>
+    <ul class="videos"></ul>
+    <noscript><p>Für die Wiedergabe wird JavaScript benötigt.</p></noscript>
+    <p class="klein" style="margin-top:1.5rem">YouTube-Videos werden erst beim Anklicken geladen. Dabei werden Daten an YouTube übermittelt, siehe <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  </section>
+
+  <section class="rahmen abschnitt reise">
+    <h2>be part of our musical journey</h2>
+    <img src="bilder/journey.jpg" width="1100" height="650" alt="" loading="lazy">
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="rahmen">
+    <p>© Alle Rechte vorbehalten</p>
+    <ul>
+      <li><a href="https://www.facebook.com/share/1XHnRvMavf/">Facebook</a></li>
+      <li><a href="https://instagram.com/prismatica6210">Instagram</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
