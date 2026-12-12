@@ -35,6 +35,6 @@ Webseite der Band Prismatica (Metal with Soul, Sursee). Statisches HTML/CSS/JS o
 ## Stand und offene Punkte
 
 - **Veröffentlichung offen:** Bei Hoststar ist Webspace mit PHP vorhanden (`public_html`, Web FTP), die Domain zeigt noch auf den Hoststar-Baukasten. Die Seite braucht kein PHP mehr, GitHub Pages wäre ebenfalls möglich. Das frühere Formularskript liegt in `..\Archiv\kontakt.php`.
-- **Impressum und Datenschutz:** verantwortliche Person, Adresse und Aufbewahrungsfrist der Anfragen fehlen. Als Hosting-Anbieter Hoststar eintragen, falls es dabei bleibt.
+- **Impressum und Datenschutz:** verantwortlich Peter Müller, Hosting hosttech. Offen: Aufbewahrungsfrist der Anfragen und Stand-Datum in `datenschutz.html`.
 - **Songs:** «Revolution» als 100-s-Ausschnitt (Ausblendung am Ende) in `musik/revolution.mp3`; Original in `..\Bilder\Revolution juni 25.mp3`.
 - **Bildrechte** der Fotos und Einverständnis der Abgebildeten (auch Publikum) bestätigen lassen.
