@@ -28,6 +28,7 @@ Webseite der Band Prismatica (Metal with Soul, Sursee). Statisches HTML/CSS/JS o
 | `inhalt/medien.js` | Liste der Songs (MP3 in `musik/`) und Videos |
 | `js/start.js` | Bildwechsel: Bandfoto 2 s, dann Video ganz; Bild fliegt von rechts ein; Stopp-Knopf friert das Video ein |
 | `videos/start-intro.mp4` | Intro-Video (9 s, ohne Ton) als zweites Startbild. Die frühere Bühnenanimation liegt in `..\Archiv` |
+| `js/klang.js` | Startseite: `musik/silent-praise.mp3` (33 s, aus `..\..\Videos und Bilder\Silent praise 250325.mp3`) läuft einmal; blockiert der Browser Ton, startet er beim ersten Antippen |
 | `js/media.js` | Player und Videos (YouTube lädt erst nach Klick, über youtube-nocookie) |
 | `.htaccess` | Adressen `/band` und `/media`, Komprimierung, Zwischenspeicher (nur Apache) |
 | `bilder/`, `schriften/` | Webbilder (JPEG/WebP) und Schriften Playfair Display, Source Sans Pro |

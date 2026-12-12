@@ -11,8 +11,9 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="bilder/favicon.png" type="image/png">
 <link rel="preload" href="schriften/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css">
+<link rel="stylesheet" href="css/stil.css?v=2">
 <script src="js/start.js?v=2" defer></script>
+<script src="js/klang.js" defer></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -43,10 +44,16 @@
     </div>
     <div class="buehne-text rahmen">
       <h1>Metal with Soul</h1>
+      <div class="knoepfe">
+      <button class="ton" type="button" aria-pressed="false" aria-label="Musik abspielen" hidden>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3.500v11L5 10H2z"/><path class="wellen" d="M10.500 5.500a3.500 3.500 0 0 1 0 5M12 3.500a6 6 0 0 1 0 9"/></svg>
+      </button>
       <button class="pause" type="button" aria-pressed="false" aria-label="Animation anhalten" hidden>
         <svg class="halt" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg>
         <svg class="weiter" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
       </button>
+      </div>
+      <audio class="klang-song" src="musik/silent-praise.mp3" preload="auto"></audio>
     </div>
   </section>
 
