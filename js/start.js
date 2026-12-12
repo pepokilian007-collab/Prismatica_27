@@ -13,8 +13,8 @@
   const videoIn = (i) => bilder[i].querySelector('video');
 
   function bereit(i) {
-    const video = videoIn(i);
-    if (video) return video.readyState >= 2;
+    // Das iPhone lädt Videodaten erst beim Abspielen: auf ein Video wird deshalb nicht gewartet
+    if (videoIn(i)) return true;
     const foto = bilder[i].querySelector('img');
     return foto.complete && foto.naturalWidth > 0;
   }
