@@ -33,8 +33,13 @@ a:hover { color: var(--akzent); }
 
 /* Kopf */
 .kopf { position: sticky; top: 0; z-index: 10; background: #000; }
-/* Weisse Strahlen im Stil des Logos: füllen den ganzen Bildschirm und bleiben beim Scrollen stehen */
-.strahlen::before { content: ""; position: fixed; inset: 0; height: 100lvh; z-index: -1; background: url("../bilder/strahlen.svg") center / cover no-repeat; pointer-events: none; }
+/* Hintergrund: dunkle Nebelschwaden mit feinen Linien im Stil des Logos, einzelne leuchten ab und zu kurz auf */
+.strahlen::before, .strahlen::after, .strahlen main::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 100lvh; z-index: -1; pointer-events: none; }
+.strahlen::before { background: url("../bilder/strahlen.svg") 0 0 / 100% 100% no-repeat, url("../bilder/nebel-grund.png") center / cover no-repeat; }
+.strahlen::after { background: url("../bilder/blitz-a.svg") 0 0 / 100% 100% no-repeat; opacity: 0; animation: aufleuchten 7s linear 2s infinite; }
+.strahlen main::before { background: url("../bilder/blitz-b.svg") 0 0 / 100% 100% no-repeat; opacity: 0; animation: aufleuchten 11s linear 5s infinite; }
+@keyframes aufleuchten { 0% { opacity: 0; } 1% { opacity: 1; } 3% { opacity: .15; } 4% { opacity: .8; } 9%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .strahlen::after, .strahlen main::before { animation: none; } }
 .strahlen .kopf { background: rgba(0, 0, 0, .72); }
 .kopf .rahmen { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .8rem; }
 .kopf .logo img { width: clamp(125px, 18vw, 205px); }
