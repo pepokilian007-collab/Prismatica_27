@@ -31,6 +31,7 @@ Webseite der Band Prismatica (Metal with Soul, Sursee). Statisches HTML/CSS/JS o
 | `js/klang.js` | Startseite: `musik/silent-praise.mp3` (33 s, aus `..\..\Videos und Bilder\Silent praise 250325.mp3`) läuft einmal; blockiert der Browser Ton, startet er beim ersten Antippen |
 | `js/media.js` | Player und Videos (YouTube lädt erst nach Klick, über youtube-nocookie) |
 | `.htaccess` | Adressen `/band` und `/media`, Komprimierung, Zwischenspeicher (nur Apache) |
+| `bilder/strahlen.svg` | Hintergrund mit weissen Strahlen auf Main, Band, Media (`<body class="strahlen">`) |
 | `bilder/`, `schriften/` | Webbilder (JPEG/WebP) und Schriften Playfair Display, Source Sans Pro |
 
 ## Stand und offene Punkte

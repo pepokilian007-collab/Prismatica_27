@@ -33,6 +33,9 @@ a:hover { color: var(--akzent); }
 
 /* Kopf */
 .kopf { position: sticky; top: 0; z-index: 10; background: #000; }
+/* Weisse Strahlen im Stil des Logos: füllen den ganzen Bildschirm und bleiben beim Scrollen stehen */
+.strahlen::before { content: ""; position: fixed; inset: 0; height: 100lvh; z-index: -1; background: url("../bilder/strahlen.svg") center / cover no-repeat; pointer-events: none; }
+.strahlen .kopf { background: rgba(0, 0, 0, .72); }
 .kopf .rahmen { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .8rem; }
 .kopf .logo img { width: clamp(125px, 18vw, 205px); }
 .kopf ul { display: flex; gap: clamp(.9rem, 3vw, 2.2rem); margin: 0; padding: 0; list-style: none; }
